@@ -8,19 +8,15 @@
 ---
 
 ### 👨‍💻 About Me
-- 💻 Learning and building with HTML, CSS and JavaScript.
+- 💻 building with HTML, CSS and JavaScript.
 - 🎨 Interested in UI/UX and modern web design.
 - 🤖 Exploring Artificial Intelligence.
 - 🚀 Always working on new ideas and projects.
 
 ### 🛠️ Tech Stack
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode" />
 </p>
-
-### 🚀 Featured Projects
-- **TurkmenArt** — An e-commerce website inspired by Turkmen art and culture.
-- More exciting projects coming soon!
 
 ### 📊 GitHub Stats
 <p>
